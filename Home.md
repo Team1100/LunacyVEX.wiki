@@ -9,7 +9,7 @@ How to drive:
         left wheels forward/back  -> left joystick forward + back
 ​
 How to shoot balls:
-​
+
         shoot (top)               -> upper right trigger (6U)
 ​
 How to pick up/spit out balls:

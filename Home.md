@@ -1,8 +1,6 @@
-
-The RobotC code for the Lunacy VEX Controller
-
 This is the code that is for the kickball shooting robot (with the twin corkscrews).
 ​
+
 How to drive:
 
         right wheels forward/back -> right joystick forward + back
